@@ -1,0 +1,1 @@
+# copilotstudio-spec
