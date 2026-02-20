@@ -1,0 +1,6 @@
+# Name: Employee, HR Policy, PTO Request, Timesheet
+# This knowledge source answers questions found in the following Dataverse items: Employee, HR Policy, PTO Request, Timesheet
+kind: KnowledgeSourceConfiguration
+source:
+  kind: DataverseStructuredSearchSource
+  skillConfiguration: Employee_HRPolicyPTORequestTimesheet_NMx_i5kX3Y_nkHmZvTX_b
